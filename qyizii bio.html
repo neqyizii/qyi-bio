@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qyizii bio</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        /* Анимированный градиентный фон */
+        .background {
+            width: 100%;
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #000000, #4b0000, #990000, #1a0000);
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Основная карточка */
+        .card {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 0, 0, 0.3);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px #ff0000;
+        }
+
+        .info {
+            text-align: left;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .info p {
+            margin: 10px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .label {
+            color: #ff4d4d;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .link {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .link:hover {
+            color: #ff0000;
+            text-shadow: 0 0 5px #ff0000;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background">
+        <div class="card">
+            <h1>qyizii bio</h1>
+            <div class="info">
+                <p><span class="label">my telegram:</span> <a href="https://t.me/notqyizii" class="link">@notqyizii</a></p>
+                <p><span class="label">country:</span> russia</p>
+                <p><span class="label">briefly about yourself:</span> I make scripts/codes/mods for games like minecraft, roblox, and more.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
